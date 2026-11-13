@@ -4,7 +4,6 @@ import { Route, Routes } from 'react-router-dom'
 import './App.css'
 import New from './pages/New'
 import Home from './pages/Home'
-import Editor from './component/Editor'
 import Diary from './pages/Diary'
 import Edit from './pages/Edit'
 
