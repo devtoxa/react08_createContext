@@ -13,8 +13,8 @@ function Editor({initData , onSubmit}) {
      content : ''
    })
    useEffect(()=>{
+    console.log("Editor useEffect : " +  initData)
     if(initData){  //수정하기
-      console.log(initData)
       setState(
         {
            ...initData,

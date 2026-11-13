@@ -25,7 +25,7 @@ function New() {
                   }
       
       />
-      <Editor  onSubmit={onSubmit} />
+      <Editor  onSubmit={onSubmit}/>
     </div>
   )
 }
